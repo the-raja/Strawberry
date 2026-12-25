@@ -154,6 +154,26 @@ body.light-nav .nav {
   top: calc(-4 * var(--u));
   letter-spacing: -.005em;
 }
+.demo-badge {
+  display: inline-flex;
+  align-items: center;
+  margin-left: calc(14 * var(--u));
+  padding: max(2px, calc(3 * var(--u))) max(7px, calc(9 * var(--u)));
+  border: 1px solid rgba(210, 138, 106, .7);
+  border-radius: 999px;
+  font-size: max(10px, calc(11.5 * var(--u)));
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: .16em;
+  color: var(--accent);
+  position: relative;
+  top: calc(-5 * var(--u));
+  transition: color .4s var(--ease-out-smooth), border-color .4s var(--ease-out-smooth);
+}
+body.light-nav .demo-badge {
+  color: var(--creamHead);
+  border-color: rgba(74, 18, 16, .45);
+}
 .nav-r {
   display: flex;
   align-items: center;
@@ -681,13 +701,20 @@ html.pt .nav {
   height: 40px;
 }
 html.pt .wordmark {
-  font-size: clamp(22px, 6.4vw, 34px);
+  font-size: clamp(17px, 4.9vw, 28px);
 }
 html.pt .tagline {
   display: none;
 }
+html.pt .demo-badge {
+  margin-left: 8px;
+  padding: 3px 7px;
+  font-size: 9.5px;
+  letter-spacing: .14em;
+  top: -2px;
+}
 html.pt .nav-r {
-  gap: 14px;
+  gap: 10px;
 }
 html.pt .sub-btn {
   width: auto;
@@ -836,7 +863,7 @@ html.pt .cta-berry {
   .cta-berry {
     animation: none;
   }
-  #stage, .dot, .nav, .rail, .rail-lbl, .rail-track, .plus, .pill, .arrow, .chat, .load-bar {
+  #stage, .dot, .nav, .demo-badge, .rail, .rail-lbl, .rail-track, .plus, .pill, .arrow, .chat, .load-bar {
     transition: none;
   }
 }
